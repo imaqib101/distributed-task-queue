@@ -5,3 +5,4 @@ export * from "./workerPoolStats";
 export * from "./streamConsumerGroup";
 export * from "./circuitBreaker";
 export * from "./priorityScheduler";
+export * from "./idempotencyGuard";
