@@ -8,3 +8,5 @@ export * from "./priorityScheduler";
 export * from "./idempotencyGuard";
 export * from "./leaseManager";
 export * from "./delayedScheduler";
+export * from "./rateLimiter";
+
