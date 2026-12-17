@@ -46,6 +46,7 @@ Producer Enqueues Task
 ## ✨ Core Capabilities
 
 - ⏳ **Delayed Task Scheduler**: High-performance min-heap scheduler for relative delay & timestamp-based deferred execution (`schedule`, `scheduleAt`, `pollDue`, and `dispatchDueToQueue`).
+- 🚦 **Backpressure Controller**: High/low watermark admission gate with `tryAdmit`, `waitForCapacity`, release wakeups, and timeout-safe producer blocking.
 - 🎯 **Strict Priority Scheduling**: Enforces task execution order across `CRITICAL`, `HIGH`, `NORMAL`, and `LOW` priorities with FIFO fairness within identical priority bands.
 - ⚡ **Worker Pool Concurrency**: Limits concurrent asynchronous executions to prevent thread/memory saturation and downstream rate-limiting.
 - 🔁 **Exponential Backoff with Jitter**: Configurable delay curve with random jitter (20%) to disperse retry traffic and protect downstream dependencies.
